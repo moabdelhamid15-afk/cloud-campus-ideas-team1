@@ -5,7 +5,7 @@ Course: Advanced Information Systems. Mini project: Cloud Campus Ideas.
 | Name | GitHub username | Contribution |
 | --- | --- | --- |
 | Mohamed Ahmed | [@moabdelhamid15-afk](https://github.com/moabdelhamid15-afk) | Created the repository and wrote the README (problem, idea, target users, benefits). Opened the task Issues, then proposed this file and reflection.md on a branch through a Pull Request. |
-| (second team member: name) | @(github-username) | Wrote the team reflection in reflection.md and left the review comment on the first Pull Request. |
+| (second team member: name) | @(github-username) | Adds their own short change to the README on their own branch, and leaves the review comment on the first Pull Request. |
 
 ## How the work was divided
 
