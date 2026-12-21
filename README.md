@@ -38,4 +38,3 @@ Course material ends up spread across WhatsApp groups, personal drives and phone
 ## How we worked
 
 We used the GitHub website interface, with no command line Git and no code. The repository owner created the repository and the README, opened the task Issues, and proposed the team files on a branch through a Pull Request. The second member works on their own branch and opens their own Pull Request, and each member reviews the other's Pull Request before the change is merged into main.
-
