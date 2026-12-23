@@ -25,6 +25,7 @@ Course material ends up spread across WhatsApp groups, personal drives and phone
 - One link replaces scattered chat files, so finding a slide takes seconds instead of scrolling through weeks of messages.
 - The same folders and file names all term keep the archive usable in week twelve, not just week two.
 - Access stays inside the course group, so the material is not passed around outside the class.
+- A named owner for every course folder makes handover a single step, so the archive survives a change of representative.
 
 ## Repository contents
 
